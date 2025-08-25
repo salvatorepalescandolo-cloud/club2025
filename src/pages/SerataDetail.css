@@ -1,0 +1,26 @@
+.tavolo {
+  border: 2px solid #333;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background-color: #e9e9e9;
+}
+
+.tavolo.open {
+  border-color: red;
+  background-color: #ffe6e6;
+}
+
+.tavolo ul {
+  margin-top: 5px;
+  padding-left: 20px;
+}
+
+.cliente-minorenne {
+  color: red;
+  font-weight: bold;
+}
+
+.cliente {
+  margin-bottom: 2px;
+}
